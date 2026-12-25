@@ -1,0 +1,51 @@
+*{
+   font-family: 'inter', sans-serif;
+   margin:0;
+   padding:0;
+}
+
+.sidebar{
+    position:fixed;
+    box-sizing:border-box;
+    background:#1c2833;
+    top:0;
+    bottom:0;
+    width:300px;
+}
+.sidebar a{
+    text-decoration:none;
+    display:block;
+    padding:12px 28px;
+    color:#fff;
+    font-size:18px;
+    display:flex;
+    align-items:center;
+    transition: margin 0.4s;
+}
+.sidebar a i{
+    margin-right:16px;
+}
+.sidebar .brand{
+    font-size:28px;
+    font-weight:600;
+    text-transform: uppercase;
+}
+.sidebar .content{
+    margin-top:20px;
+}
+.sidebar .content a:hover{
+    color:#0695fe;
+    margin-left: 8px;
+}
+.button{
+    padding:5px 18px;
+    font-size:17px;
+    font-weight:bold;
+    border-radius:10px;
+    border:none;
+    margin:5px 14px;
+  &:hover{
+     background:#1c2833;
+     color:#fff;
+  }
+}
